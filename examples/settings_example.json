@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai-memory": {
+      "command": "python",
+      "args": ["-m", "ai_memory_kit.server"]
+    }
+  }
+}

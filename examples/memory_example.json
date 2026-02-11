@@ -1,0 +1,78 @@
+{
+  "notes": [
+    {
+      "id": 1,
+      "content": "Project uses Python 3.12 with FastAPI backend",
+      "tags": ["tech-stack"],
+      "created": "2026-02-11T10:00:00",
+      "updated": "2026-02-11T10:00:00"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "content": "Fix login page redirect bug",
+      "tags": ["bug", "auth"],
+      "status": "in_progress",
+      "created": "2026-02-11T10:05:00",
+      "updated": "2026-02-11T10:30:00"
+    },
+    {
+      "id": 2,
+      "content": "Add dark mode toggle to settings",
+      "tags": ["feature", "ui"],
+      "status": "pending",
+      "created": "2026-02-11T10:10:00",
+      "updated": "2026-02-11T10:10:00"
+    }
+  ],
+  "decisions": [
+    {
+      "id": 1,
+      "content": "Use JWT for auth instead of session cookies",
+      "tags": ["architecture"],
+      "created": "2026-02-11T09:00:00",
+      "updated": "2026-02-11T09:00:00"
+    }
+  ],
+  "important_facts": [
+    {
+      "id": 1,
+      "content": "Database password is stored in .env file",
+      "tags": ["config", "secrets"],
+      "created": "2026-02-11T08:00:00",
+      "updated": "2026-02-11T08:00:00"
+    },
+    {
+      "id": 2,
+      "content": "User prefers dark mode and vim keybindings",
+      "tags": ["preference"],
+      "created": "2026-02-11T08:30:00",
+      "updated": "2026-02-11T08:30:00"
+    }
+  ],
+  "last_session": {
+    "timestamp": "2026-02-11T11:00:00",
+    "summary": "Fixed authentication flow, added JWT token refresh. Login redirect bug still open.",
+    "next_steps": [
+      "Debug the redirect issue in auth middleware",
+      "Add unit tests for token refresh",
+      "Start dark mode feature"
+    ],
+    "files_touched": [
+      "src/auth/middleware.py",
+      "src/auth/jwt.py",
+      "tests/test_auth.py"
+    ]
+  },
+  "project_status": {
+    "my-web-app": {
+      "content": "In development - auth module 80% complete",
+      "details": {
+        "sprint": 3,
+        "blockers": "redirect bug"
+      },
+      "updated": "2026-02-11T11:00:00"
+    }
+  }
+}

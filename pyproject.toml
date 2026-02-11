@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "ai-memory-kit"
+version = "1.0.0"
+description = "Persistent memory system for Claude Code and local AI agents. Remember everything across sessions."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Jason Welsh"}
+]
+keywords = ["claude", "mcp", "memory", "ai", "persistent", "agent"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.optional-dependencies]
+consolidation = [
+    "anthropic>=0.30.0",
+]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/jasonwelsh/ai-memory-kit"
+Repository = "https://github.com/jasonwelsh/ai-memory-kit"
+Issues = "https://github.com/jasonwelsh/ai-memory-kit/issues"
+
+[project.scripts]
+ai-memory-install = "ai_memory_kit.scripts.install:main"
+ai-memory-consolidate = "ai_memory_kit.scripts.consolidate:main"
+ai-memory-boot = "ai_memory_kit.scripts.boot_launcher:main"
+
+[tool.setuptools.packages.find]
+include = ["ai_memory_kit*"]
